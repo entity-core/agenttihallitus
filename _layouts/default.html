@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.pal_name %}{{ page.pal_name }} – {{ page.rooli }} · {% elsif page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header>
+  <a class="brand" href="{{ '/' | relative_url }}">Agenttihallitus</a>
+  <span class="draft">luonnos</span>
+  <nav>
+    <a href="{{ '/docs/01-lahtokohdat.html' | relative_url }}">Lähtökohdat</a>
+    <a href="{{ '/docs/06-aura-boards-perusta.html' | relative_url }}">Perusta</a>
+    <a href="{{ '/docs/02-roolit.html' | relative_url }}">Roolit</a>
+    <a href="{{ '/rosteri/' | relative_url }}">Rosteri</a>
+    <a href="{{ '/docs/03-paatokset.html' | relative_url }}">Päätökset</a>
+    <a href="{{ '/docs/04-kayttotavat.html' | relative_url }}">Käyttötavat</a>
+    <a href="{{ '/docs/07-kokeilu.html' | relative_url }}">Kokeilu</a>
+    <a href="{{ '/docs/05-avoimet-kysymykset.html' | relative_url }}">Avoimet kysymykset</a>
+    <a href="{{ '/OSALLISTU.html' | relative_url }}">Osallistu</a>
+  </nav>
+</header>
+<main>
+{% if page.pal_name %}<p class="meta"><span>{{ page.tyyppi }}</span><span>{{ page.akseli }}</span><span>{{ page.status }}</span> <a href="{{ '/rosteri/' | relative_url }}">← Rosteri</a></p>{% endif %}
+{{ content }}
+</main>
+<footer>
+  <p>Avoin työ <a href="https://github.com/entity-core">Entity Coren</a> alla. Lähde ja muokkaus: <a href="https://github.com/entity-core/agenttihallitus">github.com/entity-core/agenttihallitus</a>. Lisenssi CC BY 4.0.</p>
+  <p>Perustana <a href="https://villetolvanen.com/aura-boards/">Aura Boards</a>, joka on Ville Tolvasen työ. Tämä ei ole osa Aura Boardsia.</p>
+</footer>
+</body>
+</html>

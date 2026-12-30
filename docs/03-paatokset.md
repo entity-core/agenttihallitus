@@ -14,10 +14,10 @@ Roolit kertovat, kuka katsoo asiaa. Päätökset kertovat, mitä varten. Ilman j
 | Taso | Agentti | Ihminen |
 |---|---|---|
 | Itsenäisesti | Kokoaa aineiston, tarkistaa luvut ja lähteet, vertaa aiempiin päätöksiin, muistuttaa. | Saa tuloksen. |
-| Haastaen | Tuo esiin vaihtoehdot, vastaväitteet, puuttuvan tiedon ja oletukset eri roolien näkökulmista. | Punnitsee ja kysyy lisää. |
+| Haastaen | Tuo esiin vaihtoehdot, vastaväitteet, puuttuvan tiedon ja oletukset eri roolien näkökulmista. Aina luonnoksena nimetyn ihmisen arvioitavaksi. | Punnitsee ja kysyy lisää. |
 | Ihminen päättää | Kirjaa päätöksen ja sen perusteet. | Päättää ja vastaa. |
 
-Mikä päätöstyyppi kuuluu millekin tasolle, on tämän työn avoimia kysymyksiä. Lähtöoletus: kaikki, mistä hallitus on vastuussa, on ihmisen päätös.
+Aura Boardsin tehtävätyyppiportti sanoo saman tarkemmin: poiminnan ja yhteenlaskun omistaa kone, synteesin, syyanalyysin, arvioinnin ja suosituksen nimetty ihminen. Mikä päätöstyyppi kuuluu millekin tasolle, on tämän työn avoimia kysymyksiä. Lähtöoletus: kaikki, mistä hallitus on vastuussa, on ihmisen päätös.
 
 ## Päätösmuisti
 
@@ -33,7 +33,7 @@ Myöhemmin kirjataan, mitä todella tapahtui. Näin yritys näkee kaksi asiaa: m
 
 Kaikkea ei kirjata. Kirjataan päätökset, joihin on syytä palata.
 
-Pohja on tiedostossa [mallit/paatoskortti.md](../mallit/paatoskortti.md).
+Aura Boardsin päätöskortissa on kuusi kenttää: mitä, kuka, miten, milloin, mittari ja oletus. Oletus tarkastetaan myöhemmin toteumaa vasten. Sen rekisteripohja on [itsepalvelupaketissa](06-aura-boards-perusta.md). Täällä oleva [mallit/paatoskortti.md](../mallit/paatoskortti.md) on samojen kenttien tekstimuotoinen versio, johon on lisätty vaihtoehdot ja se, mitä eri profiilit sanoivat.
 
 ## Yrityksen oma tieto
 

@@ -1,11 +1,12 @@
 # Päätöskortti: [päätöksen nimi]
 
-*Pohja. Yksi kortti yhdestä päätöksestä, johon on syytä palata.*
+*Pohja. Yksi kortti yhdestä päätöksestä, johon on syytä palata. Kentät seuraavat Aura Boardsin päätöskorttia (mitä, kuka, miten, milloin, mittari, oletus) ja merkinnät sen Proof Stackia.*
 
 | | |
 |---|---|
 | **Päivä** | |
-| **Kuka päätti** | hallitus / puheenjohtaja / muu |
+| **Kuka päätti** | nimi |
+| **Kuka vastaa toteutuksesta** | nimi, ei rooli |
 | **Päätöstyyppi** | esim. investointi, rekrytointi, strategia, rahoitus |
 | **Palataan** | päivä, jolloin tulosta katsotaan |
 
@@ -19,7 +20,7 @@ Myös se, mitä ei valittu, ja miksi.
 
 ## Millä tiedolla
 
-| Tieto | Todennettu / mallinnettu / oletettu | Lähde |
+| Tieto | T todistettu / M malli / O oletus / K koneen synteesi | Lähde |
 |---|---|---|
 | | | |
 
@@ -27,9 +28,9 @@ Myös se, mitä ei valittu, ja miksi.
 
 Erimielisyydet ja varaumat lyhyesti. Ei tarvitse olla yksimielinen.
 
-## Mitä odotetaan seuraavan
+## Oletus ja mittari
 
-Mitattavasti, jos mahdollista, ja milloin.
+Mitä odotetaan seuraavan, mistä se mitataan ja milloin.
 
 ## Mitä todella tapahtui
 

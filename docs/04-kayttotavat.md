@@ -30,17 +30,10 @@ Yksi päätösesitys käsitellään usean ajattelutavan kautta: mitä haastaja, 
 
 **Kenelle:** yritykselle, jolla on hallitus, tai pienelle yritykselle, jolla ei ole.
 
-Agenteista koottu kokoonpano käsittelee saman aineiston kuin oikea hallitus, tai toimii neuvoa-antavana hallituksena pienelle yritykselle. Puheenjohtajana on ihminen. Tulosta verrataan oikean hallituksen työhön: mitä jäi huomaamatta kummaltakin.
+Agenteista koottu kokoonpano käsittelee saman aineiston kuin oikea hallitus, tai antaa pienen yrityksen omistajalle näkökulmat, joita hänellä ei muuten olisi pöydässä. Puheenjohtajana on ihminen. Agentit eivät ole jäseniä eivätkä äänestä: tulos on analyysi, jonka ihmiset lukevat. Tulosta verrataan oikean hallituksen työhön: mitä jäi huomaamatta kummaltakin.
 
 **Tarvitsee:** kaiken edellisen ja säännöllisen rytmin.
 
 ## Ensimmäinen kokeilu
 
-Ehdotus, josta saa olla eri mieltä:
-
-1. Kuvataan 6–8 roolia [pohjalla](../mallit/roolikuvaus.md), osa ihmiseen perustuvia ja osa keinotekoisia.
-2. Valitaan yksi oikea tai todenmukainen päätösesitys yhdestä yrityksestä.
-3. Ajetaan käyttötapa 3 ihmisen toimiessa puheenjohtajana.
-4. Arvioidaan rehellisesti: tuliko jotain, mitä ihmiset eivät olisi itse huomanneet, vai jäivätkö vastaukset yleisiksi?
-
-Kokeilun yritys ja aineisto pysyvät yrityksen omina. Tänne tuodaan vain se, mitä opittiin.
+Ensimmäinen kokeilu ajaa käyttötavan 3 hallituksen kuukausirytmissä. Suunnitelma on tiedostossa [07-kokeilu.md](07-kokeilu.md).

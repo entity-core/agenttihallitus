@@ -4,7 +4,7 @@ Rooli on tapa toimia hallituksessa: mitä katsoo, mitä kysyy, mistä pitää ki
 
 ## Kaksi lähdettä roolille
 
-| | Ihmiseen perustuva | Keinotekoinen |
+| | Ihmiseen perustuva (digitaalinen kaksonen) | Keinotekoinen |
 |---|---|---|
 | Mistä syntyy | Oikean ihmisen ajattelusta, kokemuksesta ja tavasta toimia. Ihminen antaa profiilinsa itse tai hyväksyy sen. | Kuvataan tarpeesta: vastuualue, ajattelutapa tai toimiala. |
 | Vahvuus | Tuo mukaan sen, mitä kirjoista ei saa: painotukset, vaiston, tavan kysyä. | Voidaan rakentaa juuri sitä varten, mitä yritykseltä puuttuu. |
@@ -52,4 +52,6 @@ Rooleja saa olla enemmän kuin hallituksessa on paikkoja. Kokoonpano valitaan yr
 
 ## Miten rooli kuvataan
 
-Pohja on tiedostossa [mallit/roolikuvaus.md](../mallit/roolikuvaus.md). Valmiit kuvaukset tulevat kansioon `roolit/`, kun ensimmäiset on tehty.
+Ensimmäiset 14 profiilia ovat [rosterissa](../rosteri/README.md). Ne ovat kaikki keinotekoisia.
+
+Jos haluat kuvata oman tapasi toimia hallituksessa, käytä pohjaa [mallit/roolikuvaus.md](../mallit/roolikuvaus.md). Siitä tehdään profiili samaan muotoon kuin muut.

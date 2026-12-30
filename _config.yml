@@ -1,0 +1,10 @@
+title: Agenttihallitus
+description: Avoin yhteinen työ siitä, miten tekoälyagentit tukevat hallitustyötä. Puheenjohtaja on aina ihminen.
+lang: fi
+url: https://entity-core.github.io
+baseurl: /agenttihallitus
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - LICENSE

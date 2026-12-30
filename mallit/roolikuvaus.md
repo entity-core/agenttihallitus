@@ -1,6 +1,6 @@
 # Roolikuvaus: [roolin nimi]
 
-*Pohja. Kopioi, täytä ja tallenna kansioon `roolit/`. Pidä lyhyenä: yksi sivu.*
+*Pohja ihmiselle. Täytä omin sanoin, yksi sivu riittää. Kuvauksesta tehdään profiili [rosteriin](../rosteri/README.md) samaan muotoon kuin muut.*
 
 | | |
 |---|---|
