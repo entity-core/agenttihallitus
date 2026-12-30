@@ -2,7 +2,7 @@
 
 *Suunnitelma. Konetta ei ole vielä perustettu eikä mitään ajettu.*
 
-Tavoite on aito, toimiva kokeilu: yksi virtuaalikone, jolle perustetaan yhtiön aineisto ja rosterin agentit, ja jolla ajetaan hallituksen kuukausirytmi ihmisen toimiessa puheenjohtajana. Kokeilu tehdään niin, että kuka tahansa voi kopioida saman omalle koneelleen ja ottaa sen omaan käyttöönsä.
+Tavoite on aito, toimiva kokeilu: yksi virtuaalikone, jolle perustetaan yhtiön aineisto ja rosterin agentit, ja jolla ajetaan hallituksen kuukausirytmi ihmisen toimiessa puheenjohtajana. Kokoonpano on epävirallinen: neuvoa-antava hallitus tai varjohallitus, ei yhtiön virallinen hallitus. Kokeilu tehdään niin, että kuka tahansa voi kopioida saman omalle koneelleen ja ottaa sen omaan käyttöönsä.
 
 ## Mitä koneella on
 

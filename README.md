@@ -1,8 +1,8 @@
 # Agenttihallitus
 
-*Työnimi. Englanniksi Board in a Box. Luonnos 0.2, 30.12.2026. Kaikki tässä on keskeneräistä ja tarkoitettu yhdessä muokattavaksi.*
+*Työnimi. Englanniksi Board in a Box. Luonnos 0.3, 31.12.2026. Kaikki tässä on keskeneräistä ja tarkoitettu yhdessä muokattavaksi.*
 
-Agenttihallitus on avoin yhteinen työ siitä, miten tekoälyagentit voivat tukea hallitustyötä: omistajia, hallitusta ja sen yksittäisiä jäseniä. Perustana on [Aura Boards -itsepalvelupaketti](docs/06-aura-boards-perusta.md). Tavoite ei ole korvata hallitusta eikä tehdä siitä digitaalista kopiota. Tavoite on laadukkaampi erimielisyys, monipuolisempi ajattelu ja paremmin perustellut päätökset, joista yritys myös oppii.
+Agenttihallitus on avoin yhteinen työ siitä, miten tekoälyagentit voivat tukea hallitustyötä: omistajia, hallitusta ja sen yksittäisiä jäseniä. Perustana on [Aura Boards -itsepalvelupaketti](docs/06-aura-boards-perusta.md). Agenttihallitus on vaihtoehtoinen, epävirallinen kokoonpano: neuvoa-antava hallitus tai varjohallitus. Se ei korvaa virallista hallitusta, eikä se oleta, että virallinen hallitus on olemassa täydessä vahvuudessaan. Tavoite on laadukkaampi erimielisyys, monipuolisempi ajattelu ja paremmin perustellut päätökset, joista yritys myös oppii.
 
 ## Mistä tämä lähti
 
@@ -12,8 +12,10 @@ Keskustelu vei ajatusta eteenpäin ja myös muutti sitä. Yhteenveto on tiedosto
 
 ## Periaatteet
 
+Nämä ovat ehdotuksia keskustelun pohjaksi.
+
 1. **Puheenjohtaja on ihminen.** Agentti valmistelee, haastaa ja tarkistaa. Ihminen päättää ja vastaa päätöksestä. Sama koskee muita oikeita johtorooleja.
-2. **Agentti ei ole hallituksen jäsen.** Se on analyysi, ei ääni. Tämä on Aura Boardsin sääntö, ja se pätee täällä nimestä huolimatta.
+2. **Agentti ei ole koskaan virallinen hallituksen jäsen.** Se ei laillisestikaan voi olla. Mukana on aina vähintään yksi virallinen hallituksen jäsen, mieluiten puheenjohtaja. Agentti voi olla jäsenen avustaja, epävirallinen jäsen, osa varjohallitusta tai osa neuvoa-antavaa hallitusta. Katso [agenttien asema](docs/08-agenttien-asema.md).
 3. **Kokonaisuus ennen yksilöä.** Tavoite on hyvin toimiva omistajien, hallituksen ja johdon ketju, ei yksittäisen jäsenen optimointi.
 4. **Ei peiliä hallituksesta.** Agenttien roolit rakennetaan arvonluonnin, osaamisten ja kriittisten näkökulmien ympärille, ei istuinten mukaan.
 5. **Ilman yrityksen omaa tietoa vastaukset jäävät yleisiksi.** Roolikuvaus yksin ei riitä. Agentti tarvitsee yrityksen tilanteen, toimialan ja aiemmat päätökset.
@@ -31,6 +33,7 @@ Keskustelu vei ajatusta eteenpäin ja myös muutti sitä. Yhteenveto on tiedosto
 | [docs/05-avoimet-kysymykset.md](docs/05-avoimet-kysymykset.md) | Mitä ei vielä tiedetä |
 | [docs/06-aura-boards-perusta.md](docs/06-aura-boards-perusta.md) | Perusta: mitä Aura Boards -itsepalvelupaketista käytetään ja miten |
 | [docs/07-kokeilu.md](docs/07-kokeilu.md) | Kokeilu virtuaalikoneella ja ohje sen kopioimiseen omaan käyttöön |
+| [docs/08-agenttien-asema.md](docs/08-agenttien-asema.md) | Neljä epävirallista asemaa ja digitaalisen kaksosen vastuu |
 | [rosteri/](rosteri/README.md) | 14 agenttiprofiilin ensimmäiset luonnokset |
 | [mallit/roolikuvaus.md](mallit/roolikuvaus.md) | Pohja yhden roolin kuvaamiseen |
 | [mallit/paatoskortti.md](mallit/paatoskortti.md) | Pohja yhden päätöksen kirjaamiseen |

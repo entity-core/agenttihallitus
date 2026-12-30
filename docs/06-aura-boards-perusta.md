@@ -23,7 +23,7 @@ Siitä seuraa kaksi asiaa:
 1. **Askelmat A1–A3 tulevat ensin.** Raportointi toimii, aineisto on tarkastettu ja omistajan tahto on kirjattu. Paketti sanoo sen näin: tekoäly palkitsee järjestyksen, mutta ei korjaa prosessia, jota ei ole.
 2. **Agentti ei ole hallituksen jäsen.** Paketin sanoin: "Agentti ei ole hallituksen jäsen: se on analyysi, ei ääni." Agentin nimeäminen jäseneksi on paketissa lueteltu tyypillisten virheiden joukossa.
 
-Toinen kohta koskee myös tämän työn nimeä. Katso [avoimet kysymykset](05-avoimet-kysymykset.md).
+Tämä työ on samaa mieltä virallisesta jäsenyydestä, äänestä ja päätöksistä. Epävirallisen aseman osalta se kulkee hieman eri suuntaan. Katso [agenttien asema](08-agenttien-asema.md).
 
 ## Säännöt, jotka otetaan sellaisinaan
 
@@ -31,7 +31,7 @@ Nämä ovat Aura Boardsin sääntöjä, ja jokainen [rosterin](../rosteri/README
 
 | Sääntö | Mitä se tarkoittaa täällä |
 |---|---|
-| Kone laskee, ihminen päättää | Agentti valmistelee ja tarkistaa. Päätökset tekee ihminen, ja ne kirjataan pöytäkirjaan kuten ennenkin. |
+| Kone laskee, ihminen päättää | Agentti valmistelee, tarkistaa ja suosittelee. Päätökset tekee virallinen hallitus, ja ne kirjataan pöytäkirjaan kuten ennenkin. |
 | Proof Stack | Jokainen luku ja väite merkitään: T todistettu, M malli, O oletus, K koneen synteesi. |
 | Tehtävätyyppiportti | Poiminnan ja yhteenlaskun omistaa kone. Synteesin, syyanalyysin, arvioinnin ja suosituksen omistaa nimetty ihminen: nimi, ei rooli. |
 | Poissaoloväitteen kielto | "En löytänyt käsittelyä" ei ole sama kuin "asiaa ei ole käsitelty". |

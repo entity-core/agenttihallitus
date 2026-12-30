@@ -8,6 +8,7 @@ Rooli on tapa toimia hallituksessa: mitä katsoo, mitä kysyy, mistä pitää ki
 |---|---|---|
 | Mistä syntyy | Oikean ihmisen ajattelusta, kokemuksesta ja tavasta toimia. Ihminen antaa profiilinsa itse tai hyväksyy sen. | Kuvataan tarpeesta: vastuualue, ajattelutapa tai toimiala. |
 | Vahvuus | Tuo mukaan sen, mitä kirjoista ei saa: painotukset, vaiston, tavan kysyä. | Voidaan rakentaa juuri sitä varten, mitä yritykseltä puuttuu. |
+| Vastuu | Ehdotus: omistaja kantaa viime kädessä vastuun kaksosensa suosituksista, ei koskaan päätöksistä. | Se, joka ottaa profiilin käyttöön. |
 | Varottava | Ei tehdä tunnistettavaa profiilia kenestäkään ilman hänen lupaansa. Profiili ei ole ihminen eikä puhu hänen nimissään. | Jää helposti yleiseksi, jos yrityksen oma tieto puuttuu. |
 
 Molemmat ovat tässä työssä yhtä päteviä. Alkuperäinen ajatus lähti ihmisistä, ja se näkökulma pidetään mukana.

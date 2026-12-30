@@ -1,6 +1,6 @@
 # Rosteri
 
-*Luonnos 0.1, 30.12.2026.*
+*Luonnos 0.2, 31.12.2026.*
 
 Rosteri on joukko profiileja, joista kootaan kokoonpano yhtiön tilanteen mukaan. Profiileja on tarkoituksella enemmän kuin yhteen kokoonpanoon tarvitaan.
 
@@ -9,7 +9,7 @@ Jokainen profiili on kirjoitettu avoimen PAL-määrittelyn mukaan: yksi tekstiti
 ## Kaksi tyyppiä
 
 - **Keinotekoinen.** Kuvattu tarpeesta: vastuualue tai ajattelutapa. Kaikki alla olevat ovat tätä tyyppiä.
-- **Digitaalinen kaksonen.** Perustuu oikean ihmisen tapaan toimia hallituksessa. Ihminen antaa profiilinsa itse, omistaa sen ja voi vetää sen pois. Näitä ei vielä ole.
+- **Digitaalinen kaksonen.** Perustuu oikean ihmisen tapaan toimia hallituksessa. Ihminen antaa profiilinsa itse, omistaa sen ja voi vetää sen pois. Ehdotus on, että omistaja kantaa viime kädessä vastuun kaksosensa suosituksista, ei koskaan päätöksistä. Katso [agenttien asema](../docs/08-agenttien-asema.md). Näitä ei vielä ole.
 
 ## Profiilit
 
@@ -44,7 +44,7 @@ Kuvauksesta tehdään profiili samaan muotoon kuin muut. Se kuvaa ajattelutapaas
 
 ## Kokoonpanon valinta
 
-Kokoonpanoon kuuluu aina ihminen puheenjohtajana. Hyvä lähtö yhdelle päätökselle on neljästä kuuteen profiilia:
+Kokoonpanoon kuuluu aina vähintään yksi virallinen hallituksen jäsen, mieluiten puheenjohtaja, joka johtaa työtä. Hyvä lähtö yhdelle päätökselle on neljästä kuuteen profiilia:
 
 - se vastuualue, jota päätös eniten koskee
 - Sakari, jotta päätös pysyy omistajan tahdossa

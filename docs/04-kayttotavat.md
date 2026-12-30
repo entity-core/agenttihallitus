@@ -26,11 +26,11 @@ Yksi päätösesitys käsitellään usean ajattelutavan kautta: mitä haastaja, 
 
 **Tarvitsee:** roolit, päätösesityksen ja yrityksen tietopohjan.
 
-## 4. Varjohallitus
+## 4. Varjohallitus tai neuvoa-antava hallitus
 
 **Kenelle:** yritykselle, jolla on hallitus, tai pienelle yritykselle, jolla ei ole.
 
-Agenteista koottu kokoonpano käsittelee saman aineiston kuin oikea hallitus, tai antaa pienen yrityksen omistajalle näkökulmat, joita hänellä ei muuten olisi pöydässä. Puheenjohtajana on ihminen. Agentit eivät ole jäseniä eivätkä äänestä: tulos on analyysi, jonka ihmiset lukevat. Tulosta verrataan oikean hallituksen työhön: mitä jäi huomaamatta kummaltakin.
+Agenteista koottu kokoonpano käsittelee saman aineiston kuin oikea hallitus, tai antaa pienen yrityksen omistajalle näkökulmat, joita hänellä ei muuten olisi pöydässä. Puheenjohtajana on ihminen. Agentit eivät ole virallisia jäseniä eivätkä äänestä: ne antavat näkemyksiä ja suosituksia, ja päätökset tekee virallinen hallitus. Katso [agenttien asema](08-agenttien-asema.md). Tulosta verrataan oikean hallituksen työhön: mitä jäi huomaamatta kummaltakin.
 
 **Tarvitsee:** kaiken edellisen ja säännöllisen rytmin.
 
